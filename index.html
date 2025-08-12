@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Encryption Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div clas="container">
+        <h1>Pixel Encryption Tool</h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label for="imageInput">Select Image:</label>
+                <input type="file" id="imageInput" accept="image/*">
+            </div>
+            
+            <div class="control-group">
+                <label for="encryptionKey">Encryption Key:</label>
+                <input type="number" id="encryptionKey" min="0" max="255" value="128">
+            </div>
+        </div>
+        
+        <div class="image-container">
+            <div class="image-box">
+                <h3>Original Image</h3>
+                <img id="originalImage" src="" alt="Original Image">
+            </div>
+            <div class="image-box">
+                <h3>Processed Image</h3>
+                <img id="processedImage" src="" alt="Processed Image">
+                <canvas id="imageCanvas" style="display:none;"></canvas>
+            </div>
+        </div>
+        
+        <div class="buttons">
+            <button id="encryptBtn">Encrypt</button>
+            <button id="decryptBtn">Decrypt</button>
+            <button id="downloadBtn" disabled>Download Processed Image</button>
+        </div>
+        
+        <div class="status" id="statusMessage">Select an image to begin</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
